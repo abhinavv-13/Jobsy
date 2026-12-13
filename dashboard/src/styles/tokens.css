@@ -1,0 +1,89 @@
+/* ==========================================================================
+   JOBSY Design System Tokens — Alabaster Workbench
+   Crisp porcelain canvas, deep ink navy structure, otter terracotta & teal accents
+   ========================================================================== */
+
+:root {
+  /* Surfaces (60%) */
+  --surface-app: #F8F9FB;
+  --surface-sidebar: #FFFFFF;
+  --surface-card: #FFFFFF;
+  --surface-subtle: #F3F5F8;
+  --surface-hover: #EBEEF3;
+  --surface-track: #EAECEF;
+  --surface-disabled: #F1F3F6;
+
+  /* Brand & Accents (10%) */
+  --cta-primary: #C24A1B;
+  --cta-primary-hover: #A83D14;
+  --cta-primary-active: #8E320F;
+
+  --accent-brand: #D95D24;
+  --accent-soft: #FFF3ED;
+  --accent-tag: #FDE2D4;
+  --accent-text: #9E3912;
+
+  --ink-primary: #161B33;
+  --ink-hover: #252C4D;
+
+  --gold: #FFC82C;
+  --gold-soft: #FFF8DB;
+  --gold-text: #855300;
+
+  --teal: #0F9D88;
+  --teal-soft: #EAFBF8;
+  --teal-text: #0A7062;
+  --teal-border: #A5E4DA;
+
+  /* Text & Borders (30% structure) */
+  --text-primary: #161B33;
+  --text-secondary: #454C63;
+  --text-muted: #5E667E;
+  --text-disabled: #949BB0;
+
+  --border-hairline: rgba(22, 27, 51, 0.08);
+  --border-control: rgba(22, 27, 51, 0.15);
+  --border-active: #161B33;
+
+  /* Semantic Feedback */
+  --success-bg: #EAFBF8;
+  --success-text: #0A7062;
+  --success-border: #A5E4DA;
+
+  --warning-bg: #FFFBEB;
+  --warning-text: #92400E;
+  --warning-border: #FDE68A;
+
+  --error-bg: #FEF2F2;
+  --error-text: #B91C1C;
+  --error-border: #FECACA;
+
+  --info-bg: #EFF5FF;
+  --info-text: #1D4ED8;
+  --info-border: #C7D8FC;
+
+  /* Typography */
+  --font-heading: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Shape & Elevation */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-pill: 999px;
+
+  --shadow-card-hover: 0 1px 2px rgba(22, 27, 51, 0.04), 0 6px 16px rgba(22, 27, 51, 0.06);
+  --shadow-popover: 0 2px 6px rgba(22, 27, 51, 0.06), 0 12px 28px rgba(22, 27, 51, 0.12);
+  --focus-ring: 0 0 0 3px rgba(217, 93, 36, 0.22);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-fast: 140ms;
+  --dur-med: 220ms;
+
+  /* Layout */
+  --header-height: 56px;
+}
